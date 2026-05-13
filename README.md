@@ -1,21 +1,21 @@
-# SQL запросы для анализа данных о продажах в интернет магазине
+# SQL queries for analyzing sales data in an online store
 
-Датасет (https://www.kaggle.com/datasets/carrie1/ecommerce-data) содержит данные о продаже товаров в период с 01/12/2010 по 09/12/2011.
+The dataset (https://www.kaggle.com/datasets/carrie1/ecommerce-data) contains data on product sales for the period from 01/12/2010 to 09/12/2011.
 
-Доступные столбцы:
+Available columns:
 
-- InvoiceNo: номер заказа
-- StockCode: код товара
-- Descriprtion: описание товара
-- Quantity: количество
-- InvoiceDate: дата заказа
-- UnitPrice: цена за единицу товара
-- CustomerID: идентификатор покупателя
-- Country: страна покупателя
+- InvoiceNo: order number
+- StockCode: product code
+- Descriprtion: product description
+- Quantity: quantity
+- InvoiceDate: order date
+- UnitPrice: unit price
+- CustomerID: buyer ID
+- Country: buyer's country
 
-Структура проекта: 
-1) Обработка исходных данных: очистка от дублей и выбросов, обработка пропусков
-2) Создание БД
-3) SQL запросы
-4) Визуализация
-5) Выводы
+Project Structure:
+1) Processing source data: removing duplicates and outliers, processing missing data
+2) Database creation
+3) SQL queries
+4) Visualization
+5) Conclusions
